@@ -1,6 +1,6 @@
 cask "notchoverlay" do
-  version "1.3.2"
-  sha256 "1f12914cc263cb7c375d860c88a2cca461fe5a6fac3e44e6b8a987758d2fe171"
+  version "1.4.0"
+  sha256 "234f261acde4688f7dc9e5de9088a5b25b38ef38c81eb9a79d8bccff1a61afbe"
 
   url "https://github.com/MatejKrcek/NotchOverlay/releases/download/v#{version}/NotchOverlay.dmg"
   name "NotchOverlay"
